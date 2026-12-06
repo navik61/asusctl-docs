@@ -14,6 +14,9 @@ notebooku. Jen texty, nic se nespouští. Vzniklo 2026-12-06 přesunem z
 - HowTo verze přehledu (generovaná): `~/Projects/HowTo/Arch/
   asusctl-aura-devices.md` – upravovat zvlášť.
 - Kopie README: `~/Projects/HowTo/asusctl.md`.
+- Git: `~/Projects/asusctl` → veřejné repo
+  https://github.com/navik61/asusctl-docs (větev `main`). Pozor: fork
+  `navik61/asusctl` je upstream, ne tohle.
 
 ## Záludnosti
 - GA403WM = jedna zóna: `asusctl aura effect --zone N` → NotSupported;
