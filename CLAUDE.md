@@ -38,7 +38,7 @@ notebooku. Jen texty, nic se nespouští. Vzniklo 2026-12-06 přesunem z
   `tipy-a-problemy*.md` míří na GitHub repo asusctl-aura-ga403wm.
 
 ## Stav
-- Bez gitu (lokální). 1 zóna potvrzena i oficiálně (2026-12-06), zapsáno
+- Git, pushnuto na `origin/main` (asusctl-docs). 1 zóna potvrzena i oficiálně (2026-12-06), zapsáno
   do `docs/asusctl-aura-devices*.md` + poznámka o RainbowWave ve starých
   `asusctl-aura-ga403wm*.md`. Další krok: rozhodnout, zda staré GA403WM
   texty zaktualizovat na asusctl 6.5 nebo smazat.
